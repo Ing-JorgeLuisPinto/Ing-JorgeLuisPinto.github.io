@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge Luis Pinto Velandia | Ingeniería de Sistemas</title>
+<meta name="description" content="Portafolio de Jorge Luis Pinto Velandia, estudiante de Ingeniería de Sistemas en la UNAB, Bucaramanga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F4; --surface:#FFFFFF; --ink:#0F2A33; --muted:#4D646D;
+  --accent:#2B50E6; --accent-ink:#FFFFFF; --sun:#FFD23F; --line:#CFDAE0;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0C1A20; --surface:#13252D; --ink:#E8F0F3; --muted:#9BB1BA; --accent:#7C98FF; --accent-ink:#0C1A20; --line:#25404A;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+p{margin:0 0 1rem;max-width:62ch}
+
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+header.top .mark{font-family:var(--display);font-weight:800;text-decoration:none}
+nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+.hero{padding:4rem 0 5rem}
+.hero h1{font-weight:800;font-size:clamp(3rem,11vw,7.5rem);letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero .role{font-family:var(--display);font-weight:500;font-size:clamp(1.25rem,3vw,1.75rem);margin:1.5rem 0 .5rem}
+.hero .where{color:var(--muted);margin-bottom:2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:.5rem;text-decoration:none;font-weight:500;border:2px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{background:var(--sun);border-color:var(--sun);color:#0F2A33}
+
+.term{margin-top:3rem;background:#0F2A33;color:#D9F2E6;border-radius:.75rem;padding:1.25rem 1.5rem;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;overflow-x:auto}
+.term .c{color:#8FB3C2}
+.term .ok{color:var(--sun)}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-weight:800;font-size:clamp(1.75rem,4vw,2.5rem);margin-bottom:1.5rem}
+
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:0;list-style:none}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;display:flex;flex-direction:column}
+.card h3{font-size:1.4rem;margin-bottom:.5rem}
+.card p{color:var(--muted);flex:1}
+.card .tech{font-size:.9rem;color:var(--ink);margin-bottom:1rem}
+.card a{font-weight:500;color:var(--accent)}
+
+.contact a.big{font-family:var(--display);font-weight:800;font-size:clamp(1.25rem,4.5vw,2.25rem);text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--sun);word-break:break-all}
+.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:560px){nav a{margin-left:.9rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#inicio">JP</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <div class="hero">
+      <h1><span>Jorge Luis</span><span>Pinto Velandia</span></h1>
+      <p class="role">Estudiante de Ingeniería de Sistemas, séptimo semestre</p>
+      <p class="where">Universidad Autónoma de Bucaramanga (UNAB) · Bucaramanga, Colombia</p>
+      <div class="btns">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="#contacto">Contactarme</a>
+      </div>
+      <div class="term" aria-hidden="true">
+        <div><span class="c">$</span> git log --oneline -n 3</div>
+        <div><span class="ok">a1f3c9e</span> Aprendiendo algo nuevo cada día</div>
+        <div><span class="ok">7b20d41</span> Construyendo proyectos con Laravel y Kotlin</div>
+        <div><span class="ok">03ce88a</span> Analizando datos con Python</div>
+      </div>
+    </div>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de séptimo semestre de Ingeniería de Sistemas en la UNAB. Me formé como bachiller técnico en Sistemas en el Instituto Tecnológico Salesiano y desde entonces me interesa construir software que resuelva problemas reales.</p>
+      <p>Estoy buscando mi primer trabajo como desarrollador de software junior, para seguir creciendo y aportar a un equipo. He construido aplicaciones web y móviles, y también trabajo con análisis de datos en Python.</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="skills">
+        <li>PHP</li>
+        <li>Laravel</li>
+        <li>Kotlin (Android)</li>
+        <li>Python</li>
+        <li>Análisis de datos</li>
+        <li>Google Colab</li>
+        <li>Bases de datos</li>
+        <li>React</li>
+        <li>Supabase</li>
+        <li>Git y GitHub</li>
+      </ul>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>InitCode</h3>
+          <p>Plataforma gamificada para aprender programación. Incluye registro seguro (validación de contraseñas, límite de intentos e indicador de fortaleza), envío de correos por SMTP y panel de administración con CRUD.</p>
+          <div class="tech">Laravel 12 · PHP · MySQL</div>
+          <a href="https://github.com/Ing-JorgeLuisPinto/Proyecto_B" target="_blank" rel="noopener">Ver código</a>
+        </article>
+        <article class="card">
+          <h3>MoveUp</h3>
+          <p>App Android nativa para ver en tiempo real las rutas de los buses de Bucaramanga. Muestra el trayecto en el mapa y los paraderos de cada ruta, e incluye un módulo para conductores con registro, ruta asignada y reporte de problemas.</p>
+          <div class="tech">Kotlin · Android</div>
+          <a href="https://github.com/Ing-JorgeLuisPinto/MoveUp" target="_blank" rel="noopener">Ver código</a>
+        </article>
+        <article class="card">
+          <h3>TintoPass</h3>
+          <p>Juego de fidelización para un puesto de tinto y galletas: sellos, rachas, niveles e insignias para motivar al cliente a volver más días. Reglas con patrones Strategy y Observer, registro de eventos en base de datos y panel de indicadores para la dueña.</p>
+          <div class="tech">Base44 · Supabase</div>
+          <a href="https://tinto-loyalty-pass.base44.app/" target="_blank" rel="noopener">Ver aplicación</a>
+        </article>
+        <article class="card">
+          <h3>UnabShop</h3>
+          <p>App móvil para la tienda de la UNAB, pensada para explorar el catálogo, usar un carrito y seguir pedidos. Incluye navegación entre inicio de sesión, registro y pantalla principal, con Firebase Authentication y Firestore.</p>
+          <div class="tech">Android · Firebase</div>
+          <a href="https://github.com/Ing-JorgeLuisPinto/UnabShop" target="_blank" rel="noopener">Ver código</a>
+        </article>
+        <article class="card">
+          <h3>Demanda de bicicletas compartidas</h3>
+          <p>Proyecto de preprocesamiento y analítica con el dataset Seoul Bike Sharing Demand, orientado a predecir la demanda horaria de bicicletas.</p>
+          <div class="tech">Python · Google Colab</div>
+        </article>
+        <article class="card">
+          <h3>Clasificación de imágenes con CNN</h3>
+          <p>Taller de ciencia de datos sobre CIFAR-10: análisis exploratorio y comparación de cuatro modelos, desde una red densa hasta una CNN optimizada.</p>
+          <div class="tech">Python · Redes neuronales convolucionales</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Contacto</h2>
+      <p>¿Tienes una oportunidad o quieres colaborar? Escríbeme.</p>
+      <a class="big" href="mailto:pintojorgeluis16@gmail.com">pintojorgeluis16@gmail.com</a>
+      <div class="links">
+        <a href="https://github.com/Ing-JorgeLuisPinto" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jorge-luis-pinto-velandia-a76705327/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Jorge Luis Pinto Velandia</footer>
+</div>
+</body>
+</html>
